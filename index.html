@@ -1,235 +1,450 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Roshani | Full Stack Developer</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Roshani's portfolio showcasing software development, web development, UI/UX design, projects and experience.">
+  <title>Roshani | Software & Web Developer</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<header>
-  <nav class="navbar">
-    <h2 class="logo">Roshani</h2>
+  <!-- NAVIGATION -->
+  <header>
+    <nav class="navbar">
+      <a href="#home" class="logo">Roshani<span>.</span></a>
 
-    <ul class="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#certifications">Certificates</a></li>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        ☰
+      </button>
 
-    </ul>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#certifications">Certificates</a></li>
+      </ul>
 
-    <button id="themeToggle">🌙</button>
-  </nav>
-</header>
+      <button id="themeToggle" aria-label="Toggle theme">🌙</button>
+    </nav>
+  </header>
 
-<!-- HERO / ABOUT -->
-<section class="hero" id="about">
-  <div class="hero-content">
-    <div class="text">
-      <h1>Hi, I'm <span>Roshani</span></h1>
-      <h3>Full Stack Developer Intern • Delhi, India</h3>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+
+        <div class="text">
+          <p class="eyebrow">HELLO, I'M ROSHANI</p>
+
+          <h1>Building ideas into <span>digital experiences.</span></h1>
+
+          <h3>Software Developer · Web Development · UI/UX</h3>
+
+          <p>
+            I'm a Computer Science graduate interested in building useful,
+            intuitive and well-designed digital solutions. My experience
+            spans full-stack web development, UI/UX design, databases and
+            Python-based applications, along with hands-on exposure to
+            AI/ML concepts.
+          </p>
+
+          <p>
+            I enjoy exploring how technology and thoughtful design come
+            together to solve real-world problems. I'm always learning,
+            experimenting and looking for opportunities to grow as a
+            technology professional.
+          </p>
+
+          <div class="buttons">
+            <a href="#projects" class="btn primary">Explore My Work</a>
+            <a href="Roshani-Resume.pdf" class="btn" target="_blank">
+              View Resume
+            </a>
+          </div>
+
+          <div class="social-links">
+            <a href="https://github.com/Roshani2505" target="_blank">
+              GitHub ↗
+            </a>
+            <a href="mailto:Roshanikumari250305@gmail.com">
+              Email Me ↗
+            </a>
+          </div>
+        </div>
+
+        <div class="image">
+          <img src="profile.jpeg" alt="Portrait of Roshani">
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <h2 class="section-title">A Little About Me</h2>
+
+      <div class="about-content">
+        <p>
+          My journey in technology has allowed me to explore different
+          areas of computer science, from programming and database
+          management to web application development and interface design.
+        </p>
+
+        <p>
+          I have worked on projects involving React, Node.js, Python,
+          MySQL and MongoDB, and have gained practical experience through
+          internships in frontend development and AI/ML. I also enjoy
+          working with Figma to turn ideas into clear and user-friendly
+          interfaces.
+        </p>
+
+        <p>
+          Beyond technical skills, I value curiosity, collaboration and
+          continuous learning. I believe good technology should not only
+          work well but also make things simpler for the people using it.
+        </p>
+      </div>
+    </section>
+
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <h2 class="section-title">Skills & Technologies</h2>
+
+      <p class="section-subtitle">
+        A mix of development, design and technical fundamentals.
+      </p>
+
+      <div class="cards">
+
+        <div class="card">
+          <h3>Programming</h3>
+          <p>Python, C, C++, JavaScript</p>
+        </div>
+
+        <div class="card">
+          <h3>Web Development</h3>
+          <p>HTML, CSS, React.js, Node.js, Express.js, REST APIs</p>
+        </div>
+
+        <div class="card">
+          <h3>UI/UX & Design</h3>
+          <p>Figma, Canva, Wireframing, UI Prototyping, Responsive Design</p>
+        </div>
+
+        <div class="card">
+          <h3>Databases</h3>
+          <p>MySQL, MongoDB, PostgreSQL</p>
+        </div>
+
+        <div class="card">
+          <h3>Systems & Networking</h3>
+          <p>Windows, Basic Linux, OS Concepts, TCP/IP, DNS, DHCP, LAN/WAN</p>
+        </div>
+
+        <div class="card">
+          <h3>Tools & Platforms</h3>
+          <p>Git, GitHub, VS Code, Postman, Vercel, Netlify</p>
+        </div>
+
+        <div class="card">
+          <h3>Python & Data</h3>
+          <p>Pandas, NumPy, Matplotlib, Streamlit, OpenPyXL</p>
+        </div>
+
+        <div class="card">
+          <h3>Technical Fundamentals</h3>
+          <p>Software Troubleshooting, Application Troubleshooting, MS Office</p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <h2 class="section-title">Selected Projects</h2>
+
+      <p class="section-subtitle">
+        Practical work where I explore ideas, build solutions and learn by doing.
+      </p>
+
+      <div class="cards">
+
+        <!-- SKILL EXCHANGE -->
+        <div class="card project-card">
+          <p class="project-category">FULL STACK DEVELOPMENT</p>
+
+          <h3>Skill Exchange Platform</h3>
+
+          <p>
+            A community-driven platform designed to help students exchange
+            skills, connect with one another and collaborate through
+            structured skill listings.
+          </p>
+
+          <ul class="project-desc">
+            <li>Developed a full-stack platform with a React frontend and Node.js backend.</li>
+            <li>Implemented authentication, profile management and CRUD operations.</li>
+            <li>Built RESTful APIs using Express.js and integrated MongoDB.</li>
+            <li>Worked on protected routes and secure user access using JWT authentication.</li>
+          </ul>
+
+          <p>
+            <strong>Tech Stack:</strong>
+            React.js, Node.js, Express.js, MongoDB, JWT, REST APIs
+          </p>
+
+          <div class="project-links">
+            <a href="https://github.com/Roshani2505/SkillXchange-Frontend-" target="_blank">
+              GitHub Repository ↗
+            </a>
+          </div>
+
+          <p><em>Currently under development.</em></p>
+        </div>
+
+
+        <!-- BIZMART -->
+        <div class="card project-card">
+          <p class="project-category">WEB APPLICATION</p>
+
+          <h3>BizMart – E-Commerce Platform</h3>
+
+          <p>
+            A full-stack e-commerce platform designed for small businesses
+            to manage products and provide a smooth online shopping experience.
+          </p>
+
+          <ul class="project-desc">
+            <li>Developed product management and secure authentication features.</li>
+            <li>Implemented shopping cart, wishlist and order management.</li>
+            <li>Built backend services and REST APIs using Node.js and Express.js.</li>
+            <li>Integrated PostgreSQL through Supabase and designed responsive interfaces.</li>
+          </ul>
+
+          <p>
+            <strong>Tech Stack:</strong>
+            React.js, Node.js, Express.js, PostgreSQL, Supabase, Tailwind CSS
+          </p>
+
+          <div class="project-links">
+            <a href="https://github.com/Roshani2505" target="_blank">
+              Explore GitHub ↗
+            </a>
+          </div>
+        </div>
+
+
+        <!-- SMART DATA PROCESSING -->
+        <div class="card project-card">
+          <p class="project-category">PYTHON & DATA AUTOMATION</p>
+
+          <h3>Smart Data Processing & Automation System</h3>
+
+          <p>
+            A Python-based application that simplifies data preparation,
+            cleaning, analysis and Excel report generation through an
+            interactive interface.
+          </p>
+
+          <ul class="project-desc">
+            <li>Built an interactive application using Streamlit.</li>
+            <li>Automated missing-value handling, duplicate removal and data validation.</li>
+            <li>Integrated MySQL to store cleaned sales records.</li>
+            <li>Generated formatted Excel reports with summary and category-wise analysis.</li>
+          </ul>
+
+          <p>
+            <strong>Tech Stack:</strong>
+            Python, Streamlit, Pandas, MySQL, OpenPyXL
+          </p>
+
+          <div class="project-links">
+            <a href="https://github.com/Roshani2505" target="_blank">
+              Explore GitHub ↗
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <h2 class="section-title">Experience</h2>
+
+      <div class="grid-container">
+
+        <div class="card">
+          <p class="project-category">JUNE 2026 – AUGUST 2026</p>
+          <h3>AI/ML Intern</h3>
+          <p><strong>Netaji Subhas University of Technology (NSUT)</strong></p>
+
+          <ul class="job-desc">
+            <li>Implemented supervised learning algorithms and neural network concepts using Python and PyTorch.</li>
+            <li>Used NumPy, Pandas and Matplotlib for data preprocessing and visualization.</li>
+            <li>Built and trained neural network models under mentorship.</li>
+            <li>Collaborated on AI/ML workflows and model development.</li>
+          </ul>
+        </div>
+
+
+        <div class="card">
+          <p class="project-category">MAY 2026 – JULY 2026</p>
+          <h3>Frontend Developer Intern</h3>
+          <p><strong>Webthism</strong></p>
+
+          <ul class="job-desc">
+            <li>Designed responsive web and mobile UI layouts, wireframes and interactive prototypes using Figma.</li>
+            <li>Created reusable UI components, color systems, typography and layouts.</li>
+            <li>Applied modern UI/UX principles to improve interface consistency.</li>
+            <li>Collaborated with developers to deliver implementation-ready designs.</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- EDUCATION -->
+    <section class="section" id="education">
+      <h2 class="section-title">Education & Learning</h2>
+
+      <div class="grid-container">
+
+        <div class="card">
+          <p class="project-category">2023 – 2026</p>
+          <h3>Bachelor of Computer Applications</h3>
+          <p><strong>Indira Gandhi National Open University (IGNOU)</strong></p>
+          <span>Completed</span>
+        </div>
+
+        <div class="card">
+          <p class="project-category">2024 – 2027</p>
+          <h3>Diploma in Computer Science Engineering</h3>
+          <p><strong>Guru Nanak Dev DSEU Rohini Campus</strong></p>
+          <span>Pursuing</span>
+        </div>
+
+        <div class="card">
+          <p class="project-category">SEPTEMBER 2025 – MARCH 2026</p>
+          <h3>Full Stack Web Development</h3>
+          <p><strong>Masai School</strong></p>
+          <p>
+            Completed an intensive six-month program focused on MERN stack
+            development, databases, Git and deployment.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications" class="section">
+      <h2 class="section-title">Certifications</h2>
+
+      <p class="section-subtitle">
+        Learning experiences and certifications across technology and data.
+      </p>
+
+      <div class="certificates">
+
+        <div class="certificate">
+          <img src="certificate 1.jpeg" alt="HP LIFE certificate">
+          <h3>HP LIFE</h3>
+          <p>Data Science & Analytics</p>
+        </div>
+
+        <div class="certificate">
+          <img src="certificate 2.jpeg" alt="Deloitte certificate">
+          <h3>Deloitte Australia</h3>
+          <p>Data Analytics Job Simulation</p>
+        </div>
+
+        <div class="certificate">
+          <img src="certificate 3.jpeg" alt="Tata certificate">
+          <h3>Tata</h3>
+          <p>GenAI Powered Data Analytics</p>
+        </div>
+
+        <div class="certificate">
+          <img src="certificate 4.jpeg" alt="HP LIFE certificate">
+          <h3>HP LIFE</h3>
+          <p>Cybersecurity Awareness</p>
+        </div>
+
+        <div class="certificate">
+          <img src="certificate 5.jpeg" alt="HP LIFE certificate">
+          <h3>HP LIFE</h3>
+          <p>AI for Beginners</p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- LEADERSHIP & ACHIEVEMENTS -->
+    <section class="section" id="achievements">
+      <h2 class="section-title">Beyond Technology</h2>
+
+      <div class="cards">
+        <div class="card">
+          <p class="project-category">GOOGLE · 2026</p>
+          <h3>Google Student Ambassador</h3>
+
+          <p>
+            Selected as a Google Student Ambassador for the 2026 program.
+            Completed the program, gaining exposure to Google's student
+            community and technology ecosystem.
+          </p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+      <h2 class="section-title">Let's Connect</h2>
 
       <p>
-        I design and develop full-stack web applications that are 
-        scalable, secure, and performance-driven.
-        With hands-on experience in 
-        <strong>React, Node.js, Firebase, SQL databases, and RESTful APIs</strong>, 
-        I focus on building real-world digital solutions — not just projects.
-        Currently pursuing BCA (IGNOU) and a Diploma in CSE (DSEU),
-        I’m actively working on production-style applications that solve real user problems.
+        I'm always open to learning, collaborating and exploring new
+        opportunities in technology.
       </p>
 
       <div class="buttons">
-        <a href="#projects" class="btn primary">View Projects</a>
-        <a href="Roshani-Resume.pdf" class="btn">Download Resume</a>
-      </div>
-    </div>
+        <a href="mailto:Roshanikumari250305@gmail.com" class="btn primary">
+          Get in Touch
+        </a>
 
-    <div class="image">
-      <img src="profile.jpeg" alt="Roshani">
-    </div>
-  </div>
-</section>
-
-<!-- SKILLS -->
-<section id="skills" class="section">
-  <h2>Technical Skills</h2>
-  <div class="cards">
-    <div class="card">
-      <h3>Frontend</h3>
-      <p>HTML, CSS, JavaScript (ES6+), React.js / Next.js</p>
-    </div>
-
-    <div class="card">
-      <h3>Backend</h3>
-      <p>Node.js, Express, REST APIs</p>
-    </div>
-
-    <div class="card">
-      <h3>Database & Tools</h3>
-      <p>PostgreSQL, MySQL, Firebase, Git & GitHub</p>
-    </div>
-  </div>
-</section>
-
-<!-- Certifications -->
-<section id="certifications" class="section">
-  <h2 class="section-title">Certifications</h2>
-        <div class="certificates">
-          <div class="certificate">
-            <img src="certificate 1.jpeg">
-            <h3>HP LIFE</h3>
-            <p>Data Science & Analytics</p>
-          </div>
-          <div class="certificate">
-            <img src="certificate 2.jpeg">
-            <h3>Deloitte Australia</h3>
-            <p>Data Analytics Job Simulation</p>
-          </div>
-          <div class="certificate">
-            <img src="certificate 3.jpeg">
-            <h3>Tata</h3>
-            <p>GenAI Powered Data Analytics</p>
-          </div>
-          <div class="certificate">
-            <img src="certificate 4.jpeg">
-            <h3>HP LIFE</h3>
-            <p>Cybersecurity Awareness</p>
-          </div>
-          <div class="certificate">
-            <img src="certificate 5.jpeg">
-            <h3>HP LIFE</h3>
-            <p>AI for Beginners</p>
-          </div>
-        </div>
-      </section>
-
-
-
-<!-- PROJECTS -->
-<section id="projects" class="section">
-  <h2 class="section-title">Featured Projects</h2>
-
-  <div class="cards">
-
-    <!-- Project 1 -->
-    <div class="card">
-      <h3>AI-Powered Daily Time Tracking & Analytics Dashboard</h3>
-
-      <p>
-        A secure full-stack web application that enables users to log daily 
-        activities, track how their 24 hours are spent, and analyze productivity 
-        using interactive dashboards.
-      </p>
-
-      <ul class="project-desc">
-        <li>Implemented authentication and user data isolation with Firebase.</li>
-        <li>Modular JavaScript architecture organizes logic into auth, dashboard, and analytics.</li>
-        <li>CRUD operations allow users to log and manage daily activities.</li>
-        <li>Integrated Chart.js for analytics with pie and bar visualizations.</li>
-        <li>Structured assets and logic for maintainability and future expansion.</li>
-      </ul>
-
-      <p><strong>Tech Stack:</strong> HTML, CSS, JavaScript, Firebase Authentication, Firebase Realtime Database, Chart.js</p>
-
-      <div class="project-links">
-        <a href="https://roshani2505.github.io/Time-Tracking-and-Analytics-Dashboard/" target="_blank">Live Demo</a>
-        <a href="https://github.com/Roshani2505/Time-Tracking-and-Analytics-Dashboard" target="_blank">GitHub Repo</a>
-      </div>
-    </div>
-
-    <!-- Project 2 -->
-    <div class="card">
-      <h3>Skill Exchange Platform (MERN Stack)</h3>
-
-      <p>
-        A full-stack community-driven platform that enables users to exchange skills, 
-        collaborate, and build learning experiences through structured listings.
-      </p>
-
-      <ul class="project-desc">
-        <li>Developed user authentication and profile handling using secure REST APIs.</li>
-        <li>Implemented backend logic with MVC architecture for scalability.</li>
-        <li>Structured API routes and protected middleware for secure access.</li>
-        <li>Reusable React components and centralized API services enhance frontend reliability.</li>
-        <li>Front-end and back-end separated into client and server directories for clean code organization.</li>
-      </ul>
-
-      <p><strong>Tech Stack:</strong> MongoDB, Express.js, React.js, Node.js (MERN)</p>
-
-      <div class="project-links">
-        <a href="https://github.com/Roshani2505/SkillXchange-Frontend-" target="_blank">GitHub Repo</a>
+        <a href="https://github.com/Roshani2505" class="btn" target="_blank">
+          GitHub Profile
+        </a>
       </div>
 
-      <p><em>Currently under active development.</em></p>
-    </div>
+      <p>New Delhi, India</p>
+    </section>
 
-  </div>
-</section>
-
-<!-- Education Section -->
-<section class="section">
-  <h2 class="section-title">Education</h2>
-
-  <div class="grid-container">
-    <div class="card">
-      <h3>BCA</h3>
-      <p>IGNOU</p>
-      <span>Expected 2026</span>
-    </div>
-
-    <div class="card">
-      <h3>Diploma in CSE</h3>
-      <p>DSEU</p>
-      <span>Expected 2027</span>
-    </div>
-  </div>
-</section>
+  </main>
 
 
-<!-- Experience Section -->
-<section class="section" id="experience">
-  <h2 class="section-title">Experience</h2>
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Roshani. Designed & built with curiosity.</p>
+  </footer>
 
-  <div class="grid-container">
+  <script src="script.js"></script>
 
-    <div class="card">
-      <h3>HR Intern</h3>
-      <p><strong>Connect Job Consultancy</strong></p>
-      <span>4 Months</span>
-
-      <ul class="job-desc">
-        <li>Assisted in candidate sourcing, screening, and shortlisting.</li>
-        <li>Coordinated interviews and maintained recruitment records.</li>
-        <li>Improved communication between recruiters and applicants.</li>
-        <li>Handled onboarding documentation and HR data management.</li>
-      </ul>
-    </div>
-
-    <div class="card">
-      <h3>Client Relationship Manager</h3>
-      <p><strong>Xico India Management</strong></p>
-
-      <ul class="job-desc">
-        <li>Managed client communications and handled service queries.</li>
-        <li>Maintained long-term client relationships and ensured satisfaction.</li>
-        <li>Coordinated between internal teams and external stakeholders.</li>
-        <li>Supported business development through follow-ups and reporting.</li>
-      </ul>
-    </div>
-
-  </div>
-</section>
-
-
-<footer>
-  <p>© 2026 Roshani | Built with HTML, CSS & JS</p>
-</footer>
-
-<script src="script.js"></script>
 </body>
 </html>
